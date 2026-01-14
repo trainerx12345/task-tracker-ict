@@ -1,0 +1,5 @@
+{
+  "name": "NotionClone Pro",
+  "description": "A high-fidelity Notion-style project tracker with real-time percentage calculations based on task completion.",
+  "requestFramePermissions": []
+}
